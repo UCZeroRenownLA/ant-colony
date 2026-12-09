@@ -1,0 +1,20 @@
+# Normalise text files; keep Unity YAML diffable.
+* text=auto
+*.cs      text diff=csharp
+*.asmdef  text
+*.json    text
+*.md      text
+*.unity   text merge=unityyamlmerge eol=lf
+*.prefab  text merge=unityyamlmerge eol=lf
+*.asset   text merge=unityyamlmerge eol=lf
+*.mat     text merge=unityyamlmerge eol=lf
+*.meta    text eol=lf
+
+# Binary art and audio. Move these to Git LFS once real assets arrive.
+*.png  binary
+*.psd  binary
+*.wav  binary
+*.ogg  binary
+*.mp3  binary
+*.fbx  binary
+*.ttf  binary
